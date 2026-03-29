@@ -1,0 +1,15 @@
+{
+  "name": "strava-pixoo",
+  "version": "1.0.0",
+  "description": "Strava stats on Divoom Pixoo 64 with kudos animation",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "canvas": "^3.2.0",
+    "dotenv": "^17.3.1",
+    "node-fetch": "^3.3.2"
+  }
+}

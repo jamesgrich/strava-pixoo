@@ -1,0 +1,4 @@
+node_modules/
+strava_token.json
+*.lock
+.env
